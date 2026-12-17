@@ -2,7 +2,7 @@
 name: cad-code-review
 slug: cad-code-review
 displayName: 施工图强条自查清单 · 辅助图审
-version: 0.3.0
+version: 0.3.1
 description: 对施工图逐条做规范符合性自查，给出证据坐标、实测值、限值与计算式；用户可上传实测值按法规验算。非图审，不出合格书。
 author: lis
 license: CC-BY-NC-SA-4.0
